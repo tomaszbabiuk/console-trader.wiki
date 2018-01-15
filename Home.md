@@ -1,0 +1,10 @@
+# Welcome to the console-trader wiki!
+
+The goal of this project is to automate common trading tasks by running  a bunch of trading scripts. The project is fully transparent and no sensitive api keys are stored. The code is open sourced and everyone is welcome to contribute. Every trading task is encapsulated in one command line (for future scripting).
+
+# Use on your own risk
+
+Console-trader is a work in progress. Use this software on your own risk. Always do you diligence before investing! You're using this software on your own risk!
+
+# Getting started
+[Getting started](getting_started)
