@@ -7,7 +7,7 @@ The goal of this project is to automate common trading tasks by running  a bunch
 Console-trader is a work in progress. Use this software on your own risk. Always do you diligence before investing! You're using this software on your own risk!
 
 # For developers
-[Compiling from source](compiling)
+[Getting-started-for-developers](Getting started for developers)
 
 # For end-users
-[Getting started](getting_started)
+[Getting-started-for-end-users](Getting started for end users)
