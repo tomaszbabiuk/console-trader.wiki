@@ -20,4 +20,4 @@ Console-trader is a work in progress. Use this software on your own risk. Always
 * [Sending pushover notifications](Sending-pushover-notifications)
 
 # Notifications
-* [Sending pushover notifications](Sending-pushover-notifications)
+* [Pushover notifications configuration](Push-messaging-configuration)
