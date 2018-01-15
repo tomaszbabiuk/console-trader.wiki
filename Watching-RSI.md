@@ -35,4 +35,4 @@ You can watch RSI level and perform some action (like buy some assets or send no
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchrsiabove(pair|rsi) - action:[action]
 ```
 
-See [Buying on the dip](Buying-on-the-dip) or [Selling on the high](Selling-on-the-high) sections of this wiki.
+See [Buying on the dip](Buying-on-the-dip), [Selling on the high](Selling-on-the-high) or [Sending pushover notifications](Sending-pushover-notifications) sections of this wiki.
