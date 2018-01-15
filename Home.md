@@ -8,7 +8,7 @@ Console-trader is a work in progress. Use this software on your own risk. Always
 
 # For developers
 * [Getting started for developers](Getting-started-(for-developers))
-* [How to contribute](devs_how_to_contribute)
+* [How to contribute](How-to-contribute%3F)
 
 
 # For end-users
