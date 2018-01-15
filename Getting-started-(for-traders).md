@@ -6,16 +6,17 @@
 3. Apache Maven (to build from command line)
 
 ## Getting sources
-'''
+```
 git clone https://github.com/tomaszbabiuk/console-trader.git
-'''
+```
 
 ## Building
-'''
+```
 cd console-trader
 mvn install
-'''
+```
+
 ## Running
-'''
+```
 java -jar ./target/org.consoletrader-0.1-jar-with-dependencies.jar [program arguments here]
-'''
+```
