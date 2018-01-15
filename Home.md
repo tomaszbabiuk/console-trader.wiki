@@ -10,5 +10,5 @@ Console-trader is a work in progress. Use this software on your own risk. Always
 * [Getting started for developers](Getting-started-(for-developers))
 * [How to contribute](How-to-contribute%3F)
 
-
 # For end-users
+* [Getting started for traders](Getting-started-(for-traders))
