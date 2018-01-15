@@ -1,4 +1,4 @@
-You can use console-trader to buy assets quickly using one of those commands:
+If you need to buy/sell in a hurry, you can use console-trader to do it straight from your command line (as logging to exchange service sometimes take too much time):
 
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:marketbuy(pair|amount)
