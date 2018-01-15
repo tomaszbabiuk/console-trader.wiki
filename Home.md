@@ -18,3 +18,6 @@ Console-trader is a work in progress. Use this software on your own risk. Always
 * [Watching Rsi level](Watching-rsi)
 * [Buying/Selling using market price](Market-buy-or-sell)
 * [Sending pushover notifications](Sending-pushover-notifications)
+
+# Notifications
+* [Sending pushover notifications](Sending-pushover-notifications)
