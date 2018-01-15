@@ -1,3 +1,5 @@
+You can use console-trader to list all your portfolio (wallet) on the exchange
+
 Syntax:
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:wallet
