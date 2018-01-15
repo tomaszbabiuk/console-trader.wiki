@@ -6,5 +6,5 @@ General syntax for performing an action on specific RSI level is:
 ```
 To sell on the high you need to perform "marketsell" action. This command watches RSI of XRP/USD pair and places market order to sell 30XRP when rsi is above 70:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -watchrsiabove(XRP/USD|70) -task:marketsell(XRP/USD|30XRP)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:watchrsiabove(XRP/USD|70) -action:marketsell(XRP/USD|30XRP)
 ```
