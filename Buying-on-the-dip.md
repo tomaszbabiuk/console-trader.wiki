@@ -6,5 +6,5 @@ General syntax for performing an action on specific RSI level is:
 ```
 To buy on the dip you need to perform "marketbuy" action. This command watches RSI of XRP/USD pair and places market order to buy 30XRP when rsi is below 30:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -watchrsiabove(XRP/USD|70) -task:marketbuy(XRP/USD|30XRP)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:watchrsiabove(XRP/USD|70) -action:marketbuy(XRP/USD|30XRP)
 ```
