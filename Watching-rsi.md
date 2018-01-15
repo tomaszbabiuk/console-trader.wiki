@@ -6,7 +6,7 @@ You can use console-trader to Watch RSI level of any pair on the exchange:
 ```
 ##### Example 1:
 ```
-   -exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:watchrsibelow(XRP/USD|30)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:watchrsibelow(XRP/USD|30)
 ```
 Watches RSI of XRP/USD pair and completes when RSI is below 30. Example output:
 ```
