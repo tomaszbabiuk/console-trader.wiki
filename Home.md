@@ -16,5 +16,5 @@ Console-trader is a work in progress. Use this software on your own risk. Always
 # What can you do with console trader?
 * [Listing assets (portfolio)](Listing-assets-(portfolio))
 * [Watching Rsi level](Watching-rsi)
-* [Buying/Selling using market price](Market-buy-sell)
+* [Buying/Selling using market price](Market-buy-or-sell)
 * [Sending pushover notifications](Sending-pushover-notifications)
