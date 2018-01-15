@@ -1,11 +1,10 @@
-You can use RSI to buy on the dip. In this approach console-trader will observe RSI level on currency pair and place the order when that level is reached.
+You can use RSI to buy on the dip. In this approach console-trader will observe RSI of specified currency pair and place the order when RSI level is below threshold we define
 
+General syntax for performing an action on specific RSI level is:
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchrsibelow(pair|rsi) -action:[action]
--exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchrsiabove(pair|rsi) -action:[action]
 ```
-##### Example:
+To buy on the dip you need to perform "marketbuy" action. This command watches RSI of XRP/USD pair and places market order to buy 30XRP when rsi is below 30:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -watchrsibelow(XRP/USD|30) -task:marketbuy(XRP/USD|30XRP)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -watchrsiabove(XRP/USD|70) -task:marketbuy(XRP/USD|30XRP)
 ```
-Watches RSI of XRP/USD pair and place market order to buy 30XRP when rsi is below 30
