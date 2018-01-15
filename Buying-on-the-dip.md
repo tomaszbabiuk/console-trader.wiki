@@ -1,5 +1,3 @@
-### Watching RSI and executing action when completed
-
 You can use RSI to buy on the dip. In this approach console-trader will observe RSI level on currency pair and place the order when that level is reached.
 
 ```
