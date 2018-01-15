@@ -1,4 +1,4 @@
-Hello traders! The work on console-trader just started. There's no official release yet but to use the project you can download the sources, compile and trade from terminal.
+Hello traders! There's no official release yet but to use the project you can download the sources, compile and trade from terminal.
 
 ## Prerequisites
 1. Git (to support git commands in terminal like 'git clone', etc.)
