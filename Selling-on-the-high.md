@@ -1,4 +1,4 @@
-You can use RSI to sell on the high. In this approach console-trader will observe RSI level on currency pair and place the order when RSI level is above threshold we define
+You can use RSI to sell on the high. In this approach console-trader will observe RSI of specified currency pair and place the order when RSI level is above threshold we define
 
 General syntax for performing an action on specific RSI level is:
 ```
