@@ -1,0 +1,1 @@
+Here are the guidelines on how to contribute to console-trader project:
