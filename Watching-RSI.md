@@ -29,7 +29,7 @@ Watches RSI of XRP/USD pair and completes when RSI is above 70. Example output:
 TASK COMPLETED
 ```
 
-You can watch RSI level and perform some action (like buy some assets or send notification):
+You can watch RSI level to perform some action (like buy some assets or send notification):
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchrsibelow(pair|rsi) - action:[action]
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchrsiabove(pair|rsi) - action:[action]
