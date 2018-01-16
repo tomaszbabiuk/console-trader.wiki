@@ -25,7 +25,7 @@ Watches MACD of XRP/USD pair and completes when MACD crosses up. Example output:
 TASK COMPLETED
 ```
 
-You can watch MACD indicator and perform some action (like buy some assets or send notification):
+You can watch MACD indicator to perform some action (like buy some assets or send notification):
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchmacdcrossdown(pair) - action:[action]
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:watchmacdcrossup(pair) - action:[action]
