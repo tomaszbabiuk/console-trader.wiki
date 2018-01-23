@@ -22,7 +22,7 @@ Watches MACD of XRP/USD pair and executes task when MACD crosses down (previous 
 Watches MACD of XRP/USD pair and executes task when MACD crosses up. Example output:
 ```
 2018-01-15 10:07:11: MACD: -0.000423442431/-0.00120341023234
-TASK COMPLETED
+(task log)
 ```
 
 Also see [Buying on the dip](Buying-on-the-dip), [Selling on the high](Selling-on-the-high) or [Sending pushover notifications](Sending-pushover-notifications) sections of this wiki.
