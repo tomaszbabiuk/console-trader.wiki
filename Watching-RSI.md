@@ -7,9 +7,9 @@ You can use console-trader to Watch RSI level of any pair on the exchange and ex
 ```
 ##### Example 1:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:marketbuy(XRP/USD|10XRP) -when:rsibelow(XRP/USD|30)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:rsibelow(XRP/USD|30)
 ```
-Watches RSI of XRP/USD pair and makes a market order when RSI is below 30. Example output:
+Watches RSI of XRP/USD pair and executes task when RSI is below 30. Example output:
 ```
 2018-01-15 10:07:11: RSI: 55.41
 2018-01-15 10:12:11: RSI: 45.30
@@ -19,9 +19,9 @@ Watches RSI of XRP/USD pair and makes a market order when RSI is below 30. Examp
 
 ##### Example 2:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:marketsell(XRP/USD|100XRP) -when:rsiabove(XRP/USD|70)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:rsiabove(XRP/USD|70)
 ```
-Watches RSI of XRP/USD pair and places an order to sell 100XRP when RSI is above 70. Example output:
+Watches RSI of XRP/USD pair and executes task when RSI is above 70. Example output:
 ```
 2018-01-15 10:07:11: RSI: 45.40
 2018-01-15 10:12:11: RSI: 55.30
