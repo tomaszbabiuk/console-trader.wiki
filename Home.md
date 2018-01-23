@@ -16,7 +16,7 @@ Console-trader is a work in progress. Use this software at your own risk. Always
 * [Listing assets (portfolio)](Listing-assets-(portfolio))
 * [Watching RSI level](Watching-rsi)
 * [Watching MACD level](Watching-macd)
-* [Watching cryptocurrency market capacity](Watching-marketcap)
+* [Watching cryptocurrency market capacity](Watching-cryptocurrency-market-capacity)
 * [Buying/Selling using market price](Market-buy-or-sell)
 * [Buying on the dip](Buying-on-the-dip)
 * [Selling on the high](Selling-on-the-high)
