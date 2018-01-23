@@ -1,5 +1,5 @@
 RSI is a Relative-Strength-Index. You can read more about it [here](https://www.investopedia.com/terms/r/rsi.asp)
-You can use console-trader to Watch RSI level of any pair on the exchange:
+You can use console-trader to Watch RSI level of any pair on the exchange and execute task when completed:
 
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:[task] -when:rsibelow(pair|rsi)
