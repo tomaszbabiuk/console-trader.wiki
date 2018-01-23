@@ -14,5 +14,5 @@ If you want to use spaces in message you can wrap whole -action in quotation mar
 
 Sending only push message is useless, so you can combine this with any other task, for example you can send push when RSI for XRP is above 30
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:watchrsiabove(XRP/USD|37) "-action:pushoveralert(XxxxxXxxxxX|XxxxxXxxxxX|rsi above 30)"
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -when:rsiabove(XRP/USD|37) "-task(XxxxxXxxxxX|XxxxxXxxxxX|rsi above 30)"
 ```
