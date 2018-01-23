@@ -14,7 +14,7 @@ The value is in USD or billions of dollar:
 
 ##### Example 1:
 ```
--exchange:[exchange] -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:marketcapbelow(500BLN)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:marketcapbelow(500BLN)
 ```
 Watches market capacity and executes task when the capacity is below $500BLN
 ```
@@ -24,7 +24,7 @@ Watches market capacity and executes task when the capacity is below $500BLN
 
 ##### Example 2:
 ```
--exchange:[exchange] -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:marketcapabove(500BLN)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:marketcapabove(500BLN)
 ```
 Watches market capacity and executes task when the capacity is above $500BLN
 ```
