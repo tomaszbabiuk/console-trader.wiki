@@ -16,5 +16,3 @@ Exits 0 if RSI of XRP/USD pair is below 30. Otherwise exits 1.
 -exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:rsiabove(XRP/USD|70)
 ```
 Exits 0 if RSI of XRP/USD pair is above 70. Otherwise exits 1.
-
-See [Buying on the dip](Buying-on-the-dip), [Selling on the high](Selling-on-the-high) or [Sending pushover notifications](Sending-pushover-notifications) sections of this wiki.
