@@ -1,5 +1,5 @@
 Market capacity is really important on cryptocurrency market. The most trading pairs are connected with BTC or ETH. Usually if BTC is failing... other assets fails too.
-You can use **marketcapabove** or **marketcapbelow** tasks to build trading scripts that depends on market capacity.
+You can use **marketcapabove** or **marketcapbelow** tasks to build trading scripts that depend on market capacity.
 ```
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:marketcapabove(value)
 -exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:marketcapbelow(value)
