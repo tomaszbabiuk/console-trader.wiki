@@ -1,11 +1,11 @@
 Market capacity is really important on cryptocurrency market. The most trading pairs are connected with BTC or ETH. Usually if BTC is failing... other assets fails too.
-You can Watch market capacity and execute task only when such capacity is above or below threshold you specify:
+You can use **marketcapabove** or **marketcapbelow** tasks to build trading scripts that depends on market capacity.
 ```
--exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:[task] -when:marketcapabove(value)
--exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:[task] -when:marketcapbelow(value)
+-exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:marketcapabove(value)
+-exchange:EXCHANGE_NAME -key:YOUR_EXCHANGE_KEY -secret:YOUR_EXCHANGE_SECRET -task:marketcapbelow(value)
 ```
 
-The value is in USD or billions of dollar:
+The value should be in USD or billions of dollar:
 ```
 -when:marketcapbelow(100000) - the value here is $100000
 -when:marketcapbelow(100bln) - the value here is 100 billions of dollars (the words BLN and bln are invariant)
@@ -14,22 +14,15 @@ The value is in USD or billions of dollar:
 
 ##### Example 1:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:marketcapbelow(500BLN)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:marketcapbelow(500BLN)
 ```
-Watches market capacity and executes task when the capacity is below $500BLN
-```
-2018-01-15 10:07:11: 546 BLN
-(task log)
-```
+Exits 0 if market capacity is below $500BLN. Otherwise exits 1.
+
 
 ##### Example 2:
 ```
--exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:[task] -when:marketcapabove(500BLN)
+-exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:marketcapabove(500BLN)
 ```
-Watches market capacity and executes task when the capacity is above $500BLN
-```
-2018-01-15 10:07:11: 480 BLN
-(task log)
-```
+Exits 0 if market capacity is above $500BLN. Otherwise exits 1.
 
 Also see [Buying on the dip](Buying-on-the-dip), [Selling on the high](Selling-on-the-high) or [Sending pushover notifications](Sending-pushover-notifications) sections of this wiki.
