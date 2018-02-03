@@ -9,12 +9,12 @@ You can use console-trader to Watch RSI level of any pair on the exchange and ex
 ```
 -exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:rsibelow(XRP/USD|30)
 ```
-Exits 0 if RSI of XRP/USD pair is below 30. Otherwise returns 1.
+Exits 0 if RSI of XRP/USD pair is below 30. Otherwise exits 1.
 
 ##### Example 2:
 ```
 -exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:rsiabove(XRP/USD|70)
 ```
-Exits 0 if RSI of XRP/USD pair is above 70. Otherwise returns 1.
+Exits 0 if RSI of XRP/USD pair is above 70. Otherwise exits 1.
 
 See [Buying on the dip](Buying-on-the-dip), [Selling on the high](Selling-on-the-high) or [Sending pushover notifications](Sending-pushover-notifications) sections of this wiki.
