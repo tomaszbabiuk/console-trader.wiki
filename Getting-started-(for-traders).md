@@ -1,22 +1,9 @@
-Hello traders! There's no official release yet but to use the project you can download the sources, compile and trade from terminal.
+Hello traders! There's no official release yet but to use the project you can download the sources, compile and trade from terminal. Download latest version from [here](https://github.com/tomaszbabiuk/console-trader/releases/tag/v0.2)
 
 ## Prerequisites
-1. Git (to support git commands in terminal like 'git clone', etc.)
-2. Java JDK (version 1.8)
-3. Apache Maven (to build from command line)
+You need to have java sdk installed on your machine (so you can start java programs from the command line)
 
-## Getting sources
+## Using
 ```
-git clone https://github.com/tomaszbabiuk/console-trader.git
-```
-
-## Building
-```
-cd console-trader
-mvn install
-```
-
-## Running
-```
-java -jar ./target/org.consoletrader-0.1-jar-with-dependencies.jar [program arguments here]
+java -jar consoletrader-v0.2.jar [program arguments here]
 ```
