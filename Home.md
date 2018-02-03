@@ -17,8 +17,6 @@ Console-trader is a work in progress. Use this software at your own risk. Always
 * [Watching RSI level](Watching-rsi)
 * [Watching cryptocurrency market capacity](Watching-cryptocurrency-market-capacity)
 * [Buying/Selling using market price](Market-buy-or-sell)
-* [Buying on the dip](Buying-on-the-dip)
-* [Selling on the high](Selling-on-the-high)
 * [Sending pushover notifications](Sending-pushover-notifications)
 
 # Notifications
