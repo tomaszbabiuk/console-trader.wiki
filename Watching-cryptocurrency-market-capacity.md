@@ -24,5 +24,3 @@ Exits 0 if market capacity is below $500BLN. Otherwise exits 1.
 -exchange:bitfinex -key:XxxxxXxxxxX -secret:XxxxxXxxxxX -task:marketcapabove(500BLN)
 ```
 Exits 0 if market capacity is above $500BLN. Otherwise exits 1.
-
-Also see [Buying on the dip](Buying-on-the-dip), [Selling on the high](Selling-on-the-high) or [Sending pushover notifications](Sending-pushover-notifications) sections of this wiki.
